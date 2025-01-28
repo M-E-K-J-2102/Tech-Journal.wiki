@@ -1,6 +1,6 @@
 # Matthew's Tech Journal
 ## Course Journals
-* [[NET-150-01]]
+* [NET-150-01](https://github.com/M-E-K-J-2102/Tech-Journal/wiki/NET%E2%80%90150%E2%80%9001-SP25)
 
 
 ***

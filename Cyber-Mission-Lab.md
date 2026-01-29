@@ -28,14 +28,24 @@ when i was missing two letters to decipher, i would find the second to last one,
 I faced a big challenge regarding knowing what was being asked of me. things were not very clear at first but once i got the hang of it, i understood what i needed to do and how to look for any outliers that may be important. I realized I eneded to find the list of things that was being asked rather than just anything in general that might raise alarms
 
 * How did time constraints or complexity affect your decisions?
+i made more mistakes than usual and i also tended to run out of time trying to think about what bits to select. I feel comfortable with binary but not when I only have 10 seconds per question as i tend to just rush and approximate my answer rather than methodically check my work.
 
 ## Module 4
 * What investigative strategies helped locate the threat?
+Many of the suspicious or flagged locations/means of communications/dates/ etc. were useful in flagging the correct logs and server access attempts as well as being able to determine the important bits of information within different transmissions regarding enemy movements and plans that were about to be carried out.
+
 * Did you rely on pattern recognition, source analysis, or another method?
+I mostly relied on pattern recognition as these were all games I had been playing before and this was like the final test so i knew what i needed to do and i understood how the game sort of carried out. All i had to do was process the new amounts of data and connect the dots.
+
 * How did urgency affect your approach?
+It made my answers more rushed and less reliant but it also pushed me to find more efficient ways to carry out my tasks. Rather than adopting a strategy and sticking to it in order to carry out my assessments, i would need to take risks, find ways to improve efficiency, but sometimes i had to simply guess about flagging a piece of info
 
 ## Module 5
 * How did you integrate knowledge and tactics from Protect, Defend, Analyze, and Strike?
-* What was the most challenging aspect of this combined mission?
-* How would you improve your strategy if you could replay?
+I managed to think of all the points of interest within messages, teams, and cryptography and see if those points of interest warrented a flagging or a pass depending on what was being looked for and what seemed like suspicous activity
 
+* What was the most challenging aspect of this combined mission?
+i think the challenging part was the timing of certain actions especially the binary ip locating and the flagging of radio messages as i really needed to remember the context and the points of interest that may raise awareness. having to do numbers while under very tight timed conditions made me more prone to errors and some of the radio messages had some things that kind of blended together. i didnt know whether to flag one sentence or the next.
+
+* How would you improve your strategy if you could replay?
+Aside from pattern recognition and knowing how the game works and is supposed to go, i would try to pay more attention to any points of interest and what warrents something from being suspicious. why does as system admin accessing a database once warrent suspicious activity but someone changing their password 8 times in the span of an hour does not? just looking into the context can definitively help me improve my accuracy, efficiency, and overall knowledge. 

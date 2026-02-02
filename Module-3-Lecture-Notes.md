@@ -1,6 +1,6 @@
 # Access Control 
 ## How does Access control work?
-3 questions to keep in mind:
+### 3 questions to keep in mind:
 * How do we control access to computers?
 * How do we control access to data?
 * How do we control access to networks?

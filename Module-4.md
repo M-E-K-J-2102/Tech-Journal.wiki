@@ -1,1 +1,1 @@
-* ## [Module 4 Lecture Notes]()
+* ## [Module 4 Lecture Notes](https://github.com/M-E-K-J-2102/Tech-Journal/wiki/Module-4-Lecture-Notes)

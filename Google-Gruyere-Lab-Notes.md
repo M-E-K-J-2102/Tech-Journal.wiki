@@ -84,5 +84,12 @@ https://google-gruyere.appspot.com/614094197563433996235125112575409129573/+ADw-
 <img width="759" height="225" alt="{312EB536-7D7D-4409-8574-64DC298873D1}" src="https://github.com/user-attachments/assets/33aa6512-4ad2-48fa-aa1c-979667b2a581" />
 
 #### Reflecton questons
+Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
+* I believe the category that a reflected XSS attack falls into would be [A05:2025 - Injection](https://owasp.org/Top10/2025/A05_2025-Injection/)
 
+What kind of impact could this vulnerability have?
+* same as before, uploading a script into the browser could expose data that is not meant to be seen or is usually in a secure place but with the injection it is then aquired by the attcker. However, this has certain limitations due to URL encoding since directly typing `<` or `>` is not allowed btu there still are some workarounds
+
+How would you fix this vulnerability?
+* i would modify the input so that when a script tries to run it gets met with the `:text` modifier which prevents it from being run
 

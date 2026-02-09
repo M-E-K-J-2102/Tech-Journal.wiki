@@ -62,5 +62,27 @@ What kind of impact could this vulnerability have?
 * uploading a script into the browser could expose data that is not meant to be seen or is usually in a secure place but with the injection it is then aquired by the attcker
 
 How would you fix this vulnerability?
-* I would add a limit to what kinds of files are accepted and maybe a scanner that if it detects some script embedded within the file, it just exits and does not continue reading that file 
+* I would add a limit to what kinds of files are accepted and maybe a scanner that if it detects some script embedded within the file, it just exits and does not continue reading that file. I could also host files in a seperate domain in order for scripts to not have access to the data that lies within the main site
+
+### challenge 2 reflection (finding reflected XSS attack)
+**Step 1** analyzed different combinations to try and pass `<` and `>` into the URL field
+
+``
+https://google-gruyere.appspot.com/614094197563433996235125112575409129573/%3e%3c
+https://google-gruyere.appspot.com/614094197563433996235125112575409129573/%253e%253c
+https://google-gruyere.appspot.com/614094197563433996235125112575409129573/%c0%be%c0%bc
+https://google-gruyere.appspot.com/614094197563433996235125112575409129573/%26gt;%26lt;
+https://google-gruyere.appspot.com/614094197563433996235125112575409129573/%26amp;gt;%26amp;lt;
+https://google-gruyere.appspot.com/614094197563433996235125112575409129573/\074\x3c\u003c\x3C\u003C\X3C\U003C
+https://google-gruyere.appspot.com/614094197563433996235125112575409129573/+ADw-+AD4-
+``
+
+
+
+**Step 2** tested a valid way of getting a script into a URL
+
+<img width="759" height="225" alt="{312EB536-7D7D-4409-8574-64DC298873D1}" src="https://github.com/user-attachments/assets/33aa6512-4ad2-48fa-aa1c-979667b2a581" />
+
+#### Reflecton questons
+
 

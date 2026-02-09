@@ -52,6 +52,15 @@ Now attempt to do as many of the Gruyere activities as you can (at least 10)! Ha
 
 **Step 3:** went to the link where my file was located 
 
-<img width="600" height="200" alt="{47A34840-1E98-4F41-A4DD-ACF58D5B62E2}" src="https://github.com/user-attachments/assets/312f94cd-0a0d-4c3e-ab39-ccab625722f3" />
+<img width="650" height="200" alt="{47A34840-1E98-4F41-A4DD-ACF58D5B62E2}" src="https://github.com/user-attachments/assets/312f94cd-0a0d-4c3e-ab39-ccab625722f3" />
 
+#### Reflection questions
+Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
+* I believe the category that an XSS attack falls into would be [A05:2025 - Injection](https://owasp.org/Top10/2025/A05_2025-Injection/)
+
+What kind of impact could this vulnerability have?
+* uploading a script into the browser could expose data that is not meant to be seen or is usually in a secure place but with the injection it is then aquired by the attcker
+
+How would you fix this vulnerability?
+* I would add a limit to what kinds of files are accepted and maybe a scanner that if it detects some script embedded within the file, it just exits and does not continue reading that file 
 

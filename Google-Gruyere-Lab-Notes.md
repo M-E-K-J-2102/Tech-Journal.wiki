@@ -146,5 +146,11 @@ added `"` quotation marks to my snippet to mess with the JSON
 this helped me exploit the page since it is invisible to both the original page rendering and the page after it is refreshed since it is inserting an empty string for many things.
 
 #### Reflection Questions
+Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
+* An Stored XSS via AJAX attack would fall into the [A05:2025 - Injection](https://owasp.org/Top10/2025/A05_2025-Injection/) category since we are using the website's submissions against it yet again this time with the JSON
 
+What kind of impact could this vulnerability have?
+* This allows us to make the website think some fields are incorrectly filled out and prevent it from functioning properly thus creating a DOS attack since many simple actions would likely crash the website or not be submitted properly
 
+How would you fix this vulnerability?
+we would need more strict double and single quote acceptance and usage throughout the website in order to prevent a simple character from toppling the whole structure of the site

@@ -165,6 +165,7 @@ we would need more strict double and single quote acceptance and usage throughou
 
 <img width="600" height="150" alt="image" src="https://github.com/user-attachments/assets/12cc126f-89a0-438f-ad60-928bad4f3ccc" />
 
+#### Reflection Questions
 Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
 * Id say that a stored XSS attack via AJAX falls into the [A05:2025 - Injection](https://owasp.org/Top10/2025/A05_2025-Injection/) category since we are using the website's submissions against it but also taking advantage of the fact that it uses `eval()` when reading the json that is being passed into it when loading.
 
@@ -180,7 +181,7 @@ I would again add a check so that if any snippet contains those characters it tr
 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/5841c2ba-b1b2-445c-bf2b-8b932161af54" />
 
-
+#### Reflection Questions
 Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
 * Id say that a reflected XSS attack via AJAX falls into the [A05:2025 - Injection](https://owasp.org/Top10/2025/A05_2025-Injection/) category since we are using the website's URL structure against it by generating alerts/injecting js directly into a URL so when a user clicks on it, the js will execute
 
@@ -196,6 +197,7 @@ How would you fix this vulnerability?
 
 <img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/e9a7b3a9-bac5-4243-bd75-09b8b332e446" />
 
+#### Reflection Questions
 Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
 * I think this attack fits into the [A01:2025 - Broken Access Control](https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/) category as we are modifying our permissions without authorization from the website which gives us access to many other tools other users should not have access to
 
@@ -210,6 +212,7 @@ i would add permissions validation as changing the url on the clients side shoul
 **Step 1** create new account with cookie format allowing us to log into an account that isnt ours
 <img width="600" height="100" alt="image" src="https://github.com/user-attachments/assets/f6765adb-d7c3-44c2-b65d-a6a8735b45b3" />
 
+#### Reflection Questions
 Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
 * I think this attack fits into the [A01:2025 - Broken Access Control](https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/) category since it can be used to elevate privilege but also can fall into [A07:2025 - Authentication Failures](https://owasp.org/Top10/2025/A07_2025-Authentication_Failures/) as we are essentially using cookies in order to gain access of someone else's account.
 
@@ -229,4 +232,12 @@ How would you fix this vulnerability?
 
 <img width="600" height="100" alt="image" src="https://github.com/user-attachments/assets/31ca8670-eafe-479b-a69b-92988df1e91d" />
 
+#### Reflection Questions
+Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
+* I think this attack fits into the [A06:2025 - Insecure Design](https://owasp.org/Top10/2025/A06_2025-Insecure_Design/) category since it can be used to manipulate data on an account due to a faulty delete function for snippets. Additionally, this can also fit into [A01:2025 - Broken Access Control](https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/) since it is granting other people influence over actions within someone's account. this may not be a direct access of one's account but the same principle applies
 
+What kind of impact could this vulnerability have?
+* this could lead people to click on a link or refresh their home page and have it delete all their snippets, change data on their account or have some other faulty aspect of the website exploited against them
+
+How would you fix this vulnerability?
+* I would re-visit the architecture of the website and make it so that functions are not universal or can run across acounts but instead make them account specific and only have them be triggered from within an account. make it more modular and segmented so that there is less chance of something like this happening.

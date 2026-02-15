@@ -154,3 +154,79 @@ What kind of impact could this vulnerability have?
 
 How would you fix this vulnerability?
 we would need more strict double and single quote acceptance and usage throughout the website in order to prevent a simple character from toppling the whole structure of the site
+
+*** 
+## Challenge 6 (Reflected XSS via AJAX)
+**Step 1** insert new snippet
+
+<img width="400" height="150" alt="image" src="https://github.com/user-attachments/assets/44af7f5c-9eb8-4b92-980d-43f43cfb4314" />
+
+**Step 2** Refresh snippet page 
+
+<img width="600" height="150" alt="image" src="https://github.com/user-attachments/assets/12cc126f-89a0-438f-ad60-928bad4f3ccc" />
+
+Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
+* Id say that a stored XSS attack via AJAX falls into the [A05:2025 - Injection](https://owasp.org/Top10/2025/A05_2025-Injection/) category since we are using the website's submissions against it but also taking advantage of the fact that it uses `eval()` when reading the json that is being passed into it when loading.
+
+What kind of impact could this vulnerability have?
+* This allows us to inject any kind of js script through a snippit as long as we break out of the json parsing using `"` or `'`. 
+
+How would you fix this vulnerability?
+I would again add a check so that if any snippet contains those characters it treats them as such characters but keeping them within text and not as json notation. this way users can still use those characters but attackers cannot use them to break out and inject the website with js code. 
+
+***
+## Challenge 7 (Reflected XSS via AJAX)
+**Step 1** get someone to click the link generated
+
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/5841c2ba-b1b2-445c-bf2b-8b932161af54" />
+
+
+Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
+* Id say that a reflected XSS attack via AJAX falls into the [A05:2025 - Injection](https://owasp.org/Top10/2025/A05_2025-Injection/) category since we are using the website's URL structure against it by generating alerts/injecting js directly into a URL so when a user clicks on it, the js will execute
+
+What kind of impact could this vulnerability have?
+* what seems like a normal link to a trusted domain could actually be a phishing-like attack or could also be a different attack that installs malware or logs your activity within that site or domain
+
+How would you fix this vulnerability?
+* I would fix this by creating a list of pre-defined URLs where if a URL that is not on that list is trying to be accessed within the gruyere domain, it would return an error even if it is a valid page (but has a script attached to the end of it) this way, only valid and trusted URLs woudl be able to execute and prevent the users from being phished
+
+***
+## Challenge 8 (Elevation of Privilege)
+**Step 1** trick gruyere into thinking my account is an admin account through the URL
+
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/e9a7b3a9-bac5-4243-bd75-09b8b332e446" />
+
+Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
+* I think this attack fits into the [A01:2025 - Broken Access Control](https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/) category as we are modifying our permissions without authorization from the website which gives us access to many other tools other users should not have access to
+
+What kind of impact could this vulnerability have?
+* this impact could lead to serious implications depending on the app and what permissions a random user can elevate themselves to. it can potentially go as far as even deleting the whole domain as a whole in the most extreme of cases but generally speaking, admin level privilleges can allow for an attacker to delete and modify other accounts, change passwords, and elevate other accounts legitimately
+
+How would you fix this vulnerability?
+i would add permissions validation as changing the url on the clients side should not be granting permissions. instead, it should just return an error since the server cannot validate that those permissions are legitimate or properly updated within internal records/servers
+
+***
+## Challenge 9 (Cookie Manipulation)
+**Step 1** create new account with cookie format allowing us to log into an account that isnt ours
+<img width="600" height="100" alt="image" src="https://github.com/user-attachments/assets/f6765adb-d7c3-44c2-b65d-a6a8735b45b3" />
+
+Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
+* I think this attack fits into the [A01:2025 - Broken Access Control](https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/) category since it can be used to elevate privilege but also can fall into [A07:2025 - Authentication Failures](https://owasp.org/Top10/2025/A07_2025-Authentication_Failures/) as we are essentially using cookies in order to gain access of someone else's account.
+
+What kind of impact could this vulnerability have?
+* this can cause for a lot of fraud related attacks on people's accounts and also access to a lot of private account data
+
+How would you fix this vulnerability?
+* I would put a check that prevents certain patterns or characters from appearing in usernames in order for certain web functionality formats not to be replicated (in this case cookies) 
+
+***
+## Challenge 10  (Cross-Site Request Forgery (XSRF))
+**Step 1** lure a user to click on a request link
+
+<img width="585" height="159" alt="image" src="https://github.com/user-attachments/assets/9dcf97b1-f676-49f3-8cc1-d32e7c564b6d" />
+
+**Step 2** clicking the link deletes snippets
+
+<img width="600" height="100" alt="image" src="https://github.com/user-attachments/assets/31ca8670-eafe-479b-a69b-92988df1e91d" />
+
+

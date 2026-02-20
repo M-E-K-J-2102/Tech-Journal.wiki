@@ -1,1 +1,1 @@
-* ## [Module 6 Lecture Notes](https://github.com/M-E-K-J-2102/Tech-Journal/wiki/Module-5-Lecture-Notes)
+* ## [Module 6 Lecture Notes](https://github.com/M-E-K-J-2102/Tech-Journal/wiki/Module-6-Lecture-Notes)

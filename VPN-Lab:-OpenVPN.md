@@ -1,0 +1,35 @@
+**Deliverable 1**: 
+
+<img width="592" height="260" alt="{E7D66F50-1C4B-47A0-88FE-C22E54C2CD8B}" src="https://github.com/user-attachments/assets/98befea6-5e08-483e-85b6-f502440dfdd6" />
+
+**Deliverable 2**: 
+
+<img width="616" height="330" alt="{CB022AE6-E1CF-4BE1-B2A4-807BE79C9D9B}" src="https://github.com/user-attachments/assets/499b3bf9-b488-4c31-9bd3-d9f245f0b605" />
+
+
+<img width="999" height="796" alt="{25062CD0-F30B-4627-8E71-6BF2998F9A0F}" src="https://github.com/user-attachments/assets/8e14e49a-60d7-46d3-bfe1-9c4f41d2b894" />
+
+**Deliverable 3**: 
+
+<img width="490" height="209" alt="{78D65AB0-47EE-40AF-A3CF-29ACD05E646D}" src="https://github.com/user-attachments/assets/90a4f40e-dd2f-4908-b9d3-0fdab2b45f04" />
+
+<img width="440" height="170" alt="{7D9F4F0C-9E87-4EFA-9AE7-383B657E6D77}" src="https://github.com/user-attachments/assets/b336ed17-544e-44fc-b73e-cd861255f529" />
+
+**Deliverable 4 & 5**: 
+
+<img width="622" height="470" alt="{E7A86EB5-55DE-4689-9906-72E1F31D60D0}" src="https://github.com/user-attachments/assets/037b02c5-99ed-44ac-9f44-23c8190a2f6b" />
+
+
+<img width="1073" height="400" alt="{877315E5-A547-4380-81DB-948951D41EBF}" src="https://github.com/user-attachments/assets/54c1e8ce-03af-4796-8817-b2e9582a0c7b" />
+
+<img width="469" height="199" alt="{41819C1F-41EA-4278-A13D-4F4F5A758F10}" src="https://github.com/user-attachments/assets/c4883dbe-621d-4a8b-988d-1f38f23808c7" />
+
+**Deliverable 6**: 
+
+<img width="862" height="462" alt="{38F482E8-DC8B-46F2-B670-8EA4954D0373}" src="https://github.com/user-attachments/assets/86fc8fc8-c126-4bd9-8809-3f7fc0ab7be0" />
+
+What time did the VPN tunnel come up? Find the line that shows that the interface was assigned the tunnel IP.
+
+Search for the phrase “Initialization Sequence Completed”. What does this show about the tunnel state?
+Find the bytes sent and received when the client and server pinged each other.
+

@@ -34,5 +34,39 @@ Search for the phrase “Initialization Sequence Completed”. What does this sh
 Find the bytes sent and received when the client and server pinged each other.
 
 we had an absence of logs while doing the VPN lab. we believe it could have been a misconfiguration when installing openVPN. this can be extremely problematic as not having logs can let attackers getting away with entering and exiting systems essentially without a trace. additionaly, if an insider threat is reported, we would not be able to go back and see what employees have been doing while logged in or what information they have been accessing essentially preventing us from knowing what is even going on within our very systems we are trying to protect.
+**Deliverable 7:**
+`route print`
+ 
+<img width="698" height="660" alt="image" src="https://github.com/user-attachments/assets/3d830def-bfa6-4911-bac2-4418f905fad6" />
+
+* this shows all of the active routes for IPv4 and 6 and also shows other important info like what gateways and interfaces to use.
+
+`ipconfig /all`
+
+<img width="699" height="820" alt="image" src="https://github.com/user-attachments/assets/d4292c7d-2a37-4ffa-b793-e51d873684da" />
+
+* this command shows all interfaces, MACs, and adapter info. used extremely often because of its practicality and usefulness when debugging.
+
+`-an`
+
+<img width="326" height="399" alt="image" src="https://github.com/user-attachments/assets/8411ef3a-67c1-42c4-a1b2-e61c77170c62" />
+
+* Shows open ports on TCP and UDP as well as whether they are listening or established or something else. this command also shows what addresses are connected
+
+`netstat -b`
+
+<img width="328" height="230" alt="image" src="https://github.com/user-attachments/assets/8c391533-17e3-4c0e-af1e-fc4fa1f688fd" />
+
+* this command shows connection info, including the different services related to open ports, as well as the connected addresses and established states. 
+
+`eventvwr.msc → Application`
+(same screenshot as above)
+* There was no any events related to OpenVPN, although it can still be useful to diagnose issues related to applications, or any other windows and security issues
+
+`WF → Monitoring → Logging`
+
+<img width="574" height="415" alt="image" src="https://github.com/user-attachments/assets/785b3835-560c-41a2-8caf-989022eb346a" />
+
+* logs were not enabled so there are no logs to show. we had this issue earlier on too. 
 
 **Deliverable 8:** If we used asymmetric encryption for this same process, it would make the key exchange easier and more secure. However, encrypting all traffic asymmetrically would be much slower and require more processing power to the point where it might be impractical for the average vpn user. this is why vpns use a hybrid approach since it is able to balance asymmetric encryption to exchange a symmetric session key, and symmetric encryption for the actual data transfer.

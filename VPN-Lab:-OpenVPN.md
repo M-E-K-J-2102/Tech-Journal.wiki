@@ -28,8 +28,11 @@
 
 <img width="862" height="462" alt="{38F482E8-DC8B-46F2-B670-8EA4954D0373}" src="https://github.com/user-attachments/assets/86fc8fc8-c126-4bd9-8809-3f7fc0ab7be0" />
 
-What time did the VPN tunnel come up? Find the line that shows that the interface was assigned the tunnel IP.
+**What time did the VPN tunnel come up? Find the line that shows that the interface was assigned the tunnel IP.**
 
 Search for the phrase “Initialization Sequence Completed”. What does this show about the tunnel state?
 Find the bytes sent and received when the client and server pinged each other.
 
+we had an absence of logs while doing the VPN lab. we believe it could have been a misconfiguration when installing openVPN. this can be extremely problematic as not having logs can let attackers getting away with entering and exiting systems essentially without a trace. additionaly, if an insider threat is reported, we would not be able to go back and see what employees have been doing while logged in or what information they have been accessing essentially preventing us from knowing what is even going on within our very systems we are trying to protect.
+
+**Deliverable 8:** If we used asymmetric encryption for this same process, it would make the key exchange easier and more secure. However, encrypting all traffic asymmetrically would be much slower and require more processing power to the point where it might be impractical for the average vpn user. this is why vpns use a hybrid approach since it is able to balance asymmetric encryption to exchange a symmetric session key, and symmetric encryption for the actual data transfer.

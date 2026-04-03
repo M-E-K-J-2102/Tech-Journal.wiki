@@ -65,6 +65,7 @@ Export a screenshot of the packet capture timeline. What does the traffic volume
 **What are the key differences between “Quick scan plus” and “Intense scan plus UDP”, and when would you use each in a real world scenario?**
 * Quick scan plus is fast and checks common TCP ports. it is best used when we want a quick overview or a routine check
 * Intense scan + UDP is slower, and a deeper scan (TCP + UDP, OS detection, versions). Best used when doing a thruough audit or investigating potential vulnerabilities
+
 **Why do you think some ports show as “filtered” instead of “open” or “closed”? What does this tell you about network configuration?**
 * Filtered means a firewall or network device is blocking or dropping packets so no clear response is received
 

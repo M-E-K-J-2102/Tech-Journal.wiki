@@ -61,4 +61,37 @@ How long did it last?
 
 <img width="959" height="378" alt="image" src="https://github.com/user-attachments/assets/3e550f12-fa67-433c-bfc4-f30a410015ce" />
  
-<img width="959" height="187" alt="image" src="https://github.com/user-attachments/assets/44daf802-3e3d-40fd-9955-3ede92e2541c" />
+<img width="750" height="316" alt="image" src="https://github.com/user-attachments/assets/7f3c764a-beae-4e1f-848d-7e2638594db1" />
+
+The attacker’s CMD window should show the ICMP requests, but no replies. Why? 
+* we are sending the requests to the target but the target cannot send them back to us since it is trying to send them to a different address so it wont show up for us in the replies
+
+**SYN-scan/flood** 
+
+<img width="959" height="483" alt="image" src="https://github.com/user-attachments/assets/e1bbfae0-91de-4821-a639-3394128c708d" />
+
+<img width="621" height="478" alt="image" src="https://github.com/user-attachments/assets/8db5fd66-0c5c-4c0c-91a4-14972296e709" />
+
+Can this action be spotted /identified by the target machine as it is happening? 
+* yes, there can be monitors/scripts in place to scan for multiple syn requests coming from the same source in order to detect if the system is being pinged.
+
+the attack yeilded the following:
+* Packets: 2440
+* Time span s: 37,497
+* Average pps: 65.1
+* Average packet size, B: 84
+* Bytes: 203868
+* Average bytes/s: 5436
+* Average bits/s: 43k
+
+What are the two most common packet lengths? 
+* 40-79 was the most common with 2011 and 80-159 was second most common with 381
+What is the peak value? 
+* 780 packets
+When in the capture did it occur? 
+* between 27 and 33 seconds
+How long did it last? 
+* 6 seconds
+How does this data compare with the normal traffic statistics you obtained earlier? What are the
+differences that might be able to identify a SYN SCAN/FLOOD? 
+* normal traffic is able to process a lot more packets at a time in a very efficient manner while syn requests will be handled in smaller quantities over a longer period of time since it is trying to establish connections rather than just load data/handle regular traffic requests

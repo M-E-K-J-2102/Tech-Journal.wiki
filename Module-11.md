@@ -1,1 +1,1 @@
-* ## (Lecture Notes)[
+* ## [Lecture Notes](https://github.com/M-E-K-J-2102/Tech-Journal/wiki/Module-11-Lecture-Notes)

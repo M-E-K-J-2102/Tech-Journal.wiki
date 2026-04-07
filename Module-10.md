@@ -20,4 +20,10 @@
 
 <img width="816" height="527" alt="{893A373B-085F-48B0-98AB-C4E9B537CF4E}" src="https://github.com/user-attachments/assets/d478905a-2838-4e65-9844-31a2b98e9ba7" />
 
+* A lot of UDP 10.0.17.32 traffic was dropped because of my Network Discovery (SSDP-In) firewall rule which blocks device discovery traffic 
+* Additionally, UDP 10.0.17.48 traffic was also dropped because of my File and Printer Sharing (Echo Request) rule which deals with Local hostname resolution traffic 
+* Lastly, ICMP 10.0.17.57 was allowed since my File and Printer Sharing (Echo Request) rule deals with it which means ICMP is explicitly allowed (pings work)
 ** Deliverable 7**:
+
+<img width="663" height="647" alt="image" src="https://github.com/user-attachments/assets/49bd44ed-3fcc-471e-a696-42350735c55b" />
+

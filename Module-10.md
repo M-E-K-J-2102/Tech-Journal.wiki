@@ -28,3 +28,13 @@
 <img width="663" height="647" alt="image" src="https://github.com/user-attachments/assets/49bd44ed-3fcc-471e-a696-42350735c55b" />
 
 **Deliverable 9**:
+
+<img width="750" height="90" alt="image" src="https://github.com/user-attachments/assets/baa389a2-61f5-410b-b5e7-0b1d9ed1bfc0" />
+
+**Deliverable 10**:
+the connection is currently failing since i am actively blocking port 80 on my firewall so whenever i try curling the website, the connection does not go all the way through and times out.
+
+**Deliverable 11**: 
+
+<img width="725" height="80" alt="image" src="https://github.com/user-attachments/assets/8d29b4d9-0519-4e1c-88b3-2e3284e1cbd7" />
+

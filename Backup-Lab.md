@@ -186,3 +186,66 @@ What are modern variations (3-2-1-1-0 rule)?
     </tr>
   </tbody>
 </table>
+
+**Deliverable 13**:
+Do you currently have a backup strategy? (Yes/No)
+* Yes
+What data do you back up?
+* important personal documents, school work, finances, system configurations
+How often do you back up?
+* have different frequencies for backups depending on the criticality of the data
+* schoolwork gets backed up the least 
+* finances, healthcare, and other high importance documents get backed up much more frequently (at least monthly)
+Where are backups stored?
+* mostly in the cloud but also in a physical drive and filing cabinet
+When was the last time you tested a restore?
+* ive tested the auto backups for google, meta, and github as they have many options and preferences as to how i wish to continue with my backups.they seem to be in good shape and reliable
+What data is NOT currently backed up?
+* many of my pictures, chat history, and recent short-term projects/assignments
+What would happen if your primary device failed today?
+* (sadly it has) 
+* it would set me back about a week or so as i would need to re-implement my computer settings, re-download the tools i need, and work from scratch on anything that may not have been saved (this one is usually not a big issue)
+What would happen if your home was damaged (fire, flood, theft)?
+* I would probably loose the original copies of many documents which i also have scanned and saved digitally
+How long would it take to fully recover your data?
+* it would be a lengthly process to claim some of my documents as stolen and needing to be issued new ones or replacement cards/ids etc. (in case they are stolen) probably would take several months
+Are there single points of failure in your backup plan?
+* data i dont have backed up on my computer would be the biggest issue as it would have the most immediate effect on my work. second to that would be losing physical copies which would not immediately affect me but it would mean having to carve a lot of time out of my days to go sit in office building queues
+
+**Deliverable 14**:
+
+### Backup Schedule
+Real-time/continuous backup: (specify what)
+Daily backups: (specify what)
+Weekly backups: (specify what)
+Monthly backups: (specify what)
+
+### Backup Locations (3-2-1 Rule Implementation)
+Copy 1 (Primary): Location and method
+Copy 2 (Local secondary): Location and method
+Copy 3 (Offsite/Cloud): Location and method
+
+### Tools and Services
+Operating system backup: (specify tool)
+Cloud backup service: (specify which one)
+Local backup hardware: (external drive, NAS, etc.)
+Mobile device backup: (specify method)
+
+### Data Protection by Category
+For each data category from Section 6B, specify:
+Backup frequency
+Backup location(s)
+Retention period
+
+### Recovery Procedures
+How would you recover from a failed hard drive?
+How would you recover from a ransomware attack?
+How would you recover from a lost/stolen device?
+What is your estimated Recovery Time Objective (RTO)?
+
+### Testing and Maintenance Plan
+How often will you test restores?
+When will you review and update your backup strategy?
+How will you verify backup integrity?
+
+

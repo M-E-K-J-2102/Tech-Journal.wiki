@@ -54,3 +54,135 @@ Are there any device-specific backup features (Samsung Cloud, etc.)?
 * samsung uses samsung cloud and smart switch
 * google uses google one and google photos
 
+**Deliverable 6**: 
+<table>
+  <thead>
+    <tr>
+      <th>Service</th>
+      <th>Storage Capacity</th>
+      <th>Cost</th>
+      <th>Features</th>
+      <th>Pros</th>
+      <th>Cons</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Backblaze</td>
+      <td>Unlimited (1 computer)</td>
+      <td>~$9/month or ~$99/year</td>
+      <td>Automatic continuous backup, Unlimited storage, External drive backup included, Encryption (in transit & at rest), Limited file versioning</td>
+      <td>Very simple, set-and-forget, Unlimited storage, Fast recovery options</td>
+      <td>Limited version history, Single device per license, Less customization/control</td>
+    </tr>
+    <tr>
+      <td>IDrive</td>
+      <td>5GB free; plans up to 5TB, 10TB+</td>
+      <td>~$70/year for 5TB</td>
+      <td>Backup multiple devices, File versioning, Snapshot-based backups, Encryption, Disk image backup support</td>
+      <td>Multi-device support, Strong versioning with better ransomware recovery, Flexible backup options </td>
+      <td>Storage caps, More complex interface, Slower initial backup</td>
+    </tr>
+  </tbody>
+</table>
+
+**Deliverable 7**:
+What capacity do you need based on your data volume?
+* depending on data volume and growth, we could use  500GB – 1TB (normal for students), 1TB – 2TB (best for photos and videos), or 2TB – 5TB+ (media, coding, and full system backups)
+HDD vs. SSD: cost, speed, and reliability trade-offs
+* HDD pros: Cheapest per GB, Large capacities (2TB–20TB common), and Good for long-term storage
+* HDD cons: Slow, More fragile, Higher failure rate over time
+* SSD Pros: Much faster (5–20x), More durable, Better for frequent backups and restores
+* SSD cons: More expensive per GB
+How often should external drives be replaced?
+* HDD: every 3–5 years
+* SSD: every 5–7 years
+
+**Deliverable 8**: 
+What are the advantages of NAS vs. external drives?
+* NAS is accessible from any device on your network (or remotely)
+* External drive must be physically connected
+Cost analysis: DIY vs. pre-built NAS solutions
+* Pre-Built: $500–$800 cost, easy setup, reliable suport, and built in software. However, it is more upfront cost and less customizable
+* DIY: $400-$700 cost, fully customizable, and more powerful. However you need to know what you are doing, it is a maintenance burden, and there is no unified support
+RAID configurations and their implications for redundancy
+* RAID 0 (stripping) combines drives for speed but has no redundancy
+* RAID 1 (Mirroring) Data is duplicated across drives, so if one fails, data will still be safe
+* RAID 5 (Parity) Needs 3+ drives but balances storage, efficiency, and redundancy
+* RAID 6 is a stronger version of RAID 5 capable of surviving with 2 drive faliures
+Would a NAS solution work for your needs? Why or why not?
+* It would work if You have multiple devices, lots of data (projects, media, backups), and if you want automatic backups as well as centralized storage
+
+**Deliverable 9**:
+Do you currently use a password manager? If so, which one?
+* I use browser built in options for sites i dont really care about or have little to secure (also if it is not a password im using for other important things
+Is your password manager itself backed up? How would you recover it?
+* Firefox stores passwords locally in an encrypted database. Sync uses encryption in transit and at rest which means that the data is not stored as plain text and it requires account access
+
+**Deliverable 10**: 
+Which accounts currently have MFA enabled?
+* Almost all of my accounts have MFA enabled especially my google and banking accounts where more sensitive/important information is stored
+What MFA method do you use (SMS, authenticator app, hardware key)?
+* I use auth app and SMS as well as email confirmation codes. instead of just having a single mfa validator, i try having multiple even for the same platform
+Do you have backup MFA codes stored securely?
+* I do not, all the codes i use are temporary and get disabled within 5 minutes
+
+**Deliverable 11**: 
+What are 3-2-1 backups?
+* 3 copies of data, 2 different storage types, 1 backup offsite
+Why is each component important?
+* it is important since we have 3 copies. one of them is the working copy and the other two are backups and one of them is offsite and the other is in a different kind of storage. this ensures a lot more redundancy than if we only had 3 copies stored in the same place or just one offsite backup
+What are modern variations (3-2-1-1-0 rule)?
+* This is the updated cybersecurity standard used in enterprise environments
+* 3 Copies of Data, 2 Different Media Types, 1 Offsite Copy, 1 Offline or Immutable Copy, 0 Errors.
+* this version helps protect against ransomware and disasters.
+
+**Deliverable 12**: 
+<table>
+  <thead>
+    <tr>
+      <th>Data Category</th>
+      <th>Examples</th>
+      <th>Criticality (High/Med/Low)</th>
+      <th>Current Backup Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Personal Documents</td>
+      <td>Tax returns, health records, transcripts, government records</td>
+      <td>High</td>
+      <td>Kept in secure filing cabinet and scanend on secure drive</td>
+    </tr>
+    <tr>
+      <td>Schoolwork</td>
+      <td>Labs, tech journal, assignments</td>
+      <td>Medium/low</td>
+      <td>Backed up in Google Drive/github/desktop/cloud</td>
+    </tr>
+    <tr>
+      <td>Photos</td>
+      <td>Personal photos, event images, screenshots</td>
+      <td>Low</td>
+      <td>Partially backed up to Google Photos/device storage</td>
+    </tr>
+    <tr>
+      <td>Financial Data</td>
+      <td>Bank statements, budgeting files, investment records, payment receipts</td>
+      <td>High</td>
+      <td>Stored locally and partially in Google Drive, not consistently versioned</td>
+    </tr>
+    <tr>
+      <td>Creative Projects</td>
+      <td>Code projects, design files, videos, portfolios</td>
+      <td>Medium</td>
+      <td>local device/GitHub/Google Drive</td>
+    </tr>
+    <tr>
+      <td>System Configs</td>
+      <td>OS settings, app preferences, Wi-Fi credentials, browser profiles</td>
+      <td>Medium</td>
+      <td>Not consistently backed up; partially covered by OS/cloud sync (Google account sync where enabled)</td>
+    </tr>
+  </tbody>
+</table>

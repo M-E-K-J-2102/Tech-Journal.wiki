@@ -215,37 +215,99 @@ Are there single points of failure in your backup plan?
 **Deliverable 14**:
 
 ### Backup Schedule
-Real-time/continuous backup: (specify what)
-Daily backups: (specify what)
-Weekly backups: (specify what)
-Monthly backups: (specify what)
+Real-time/continuous backup:
+* Google drive assignments
+* github projects
+* photos on google photos
+Daily backups:
+* important personal files 
+* Financial files (receipts, invoices, statements, etc.)
+* Active assignments and projects not already on a platform
+Weekly backups:
+* Full Documents folder backup
+* Creative projects (code/design/media)
+* Export important system configs (if changed)
+Monthly backups:
+* Full system backup (snapshot basically)
+* Archive of financial and personal records
+* Offline backup copy (external drive unplugged after)
 
 ### Backup Locations (3-2-1 Rule Implementation)
-Copy 1 (Primary): Location and method
-Copy 2 (Local secondary): Location and method
-Copy 3 (Offsite/Cloud): Location and method
+Copy 1 (Primary): 
+* Laptop/Desktop internal storage
+* Used for all active work
+Copy 2 (Local secondary): 
+* External SSD (daily/weekly backups)
+* External HDD (monthly backups, kept unplugged)
+Copy 3 (Offsite/Cloud):
+* Google Drive (documents, schoolwork)
+* Google Photos (pictures and videos)
+* GitHub (code projects)
 
 ### Tools and Services
-Operating system backup: (specify tool)
-Cloud backup service: (specify which one)
-Local backup hardware: (external drive, NAS, etc.)
-Mobile device backup: (specify method)
+Operating system backup:
+* Windows File History as well as System Image Backup
+Cloud backup service:
+* Google Drive
+* Google Photos
+* GitHub
+Local backup hardware:
+* External SSD (for frequent backups)
+* External HDD (for long-term/offline storage)
+Mobile device backup:
+* iCloud or Google Backup 
+* Google Photos for media
 
 ### Data Protection by Category
-For each data category from Section 6B, specify:
-Backup frequency
-Backup location(s)
-Retention period
+#### Personal Documents (High):
+* **Frequency:** Daily
+* **Location:** Cloud and external SSD and even physical copies
+* **Retention:** Indefinite
+
+#### Schoolwork (Medium/Low):
+* **Frequency:** Continuous
+* **Location:** Google Drive as well as GitHub
+* **Retention:** 1–2 years
+
+#### Photos (Low → Medium):
+* **Frequency:** Continuous
+* **Location:** Google Photos and in an external HDD (monthly)
+* **Retention:** Indefinite
+
+#### Financial Data (High):
+* **Frequency:** Weekly and also monthly archive
+* **Location:** External SSD as well as cloud
+* **Retention:** 7+ years
+
+#### Creative Projects (Medium):
+* **Frequency:** Daily (active), weekly backup
+* **Location:** GitHub/cloud/external SSD
+* **Retention:** Indefinite
+
+#### System Configs (Medium):
+* **Frequency:** Monthly
+* **Location:** External HDD and cloud sync
+* **Retention:** Last 3–5 versions
 
 ### Recovery Procedures
 How would you recover from a failed hard drive?
+* I would try replacing the hard drive and restore the data from external SSD or cloud backup
 How would you recover from a ransomware attack?
+* I would Disconnect the device as soon as possible, then wipe the system, and restore from an offline external HDD or cloud version history. Also, i would try to look at how they were able to get in and update my structure acoordingly
 How would you recover from a lost/stolen device?
+* I would lock accounts and revoke access, then restore data from cloud backup onto new device
 What is your estimated Recovery Time Objective (RTO)?
+* for Schoolwork the ideal would be under 1 day, documents and finances would be between 1-2 days, and for a full system 2-5 days would be good
 
 ### Testing and Maintenance Plan
 How often will you test restores?
+* I'll test monthly for file recovery (Google Drive/GitHub)
+* I'll test quarterly for external drive restore
 When will you review and update your backup strategy?
+* Every 3–6 months
 How will you verify backup integrity?
+* Check version history in cloud services
+* Open/test random backup files to ensure they aren't corrupted and still accessible
+* Confirm backups are updating regularly
 
 

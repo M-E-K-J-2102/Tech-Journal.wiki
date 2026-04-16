@@ -61,7 +61,7 @@ the commands are essentially a `ctrl` + `F` but for logs. it is using a regular 
    <td>`/.git/HEAD`, `/.aws/credentials`, `/phpinfo.php`, etc.</td>
    <td>404</td>
    <td>— (no ModSec block)</td>
-   <td><strong>Recon scan</strong> — Probing for exposed secrets &amp; dev files. Returned 404s, not blocked by WAF.</td>
+   <td>Recon scan — Probing for exposed secrets &amp; dev files. Returned 404s, not blocked by WAF.</td>
   </tr>
   <tr>
    <td>17:57:51</td>
@@ -69,7 +69,7 @@ the commands are essentially a `ctrl` + `F` but for logs. it is using a regular 
    <td>`/?id=1' OR '1'='1`</td>
    <td>200</td>
    <td>920350, 980170</td>
-   <td><strong>SQL injection (not blocked)</strong> — Score=3, threshold=5. WAF warned but did not block; request passed through.</td>
+   <td>SQL injection (not blocked) — Score=3, threshold=5. WAF warned but did not block; request passed through.</td>
   </tr>
   <tr>
    <td>18:00:01</td>
@@ -77,7 +77,7 @@ the commands are essentially a `ctrl` + `F` but for logs. it is using a regular 
    <td>`/?search=&lt;script&gt;alert('xss')&lt;/script&gt;`</td>
    <td>403</td>
    <td>941100, 941110, 941160, 941390, 949110</td>
-   <td><strong>XSS — BLOCKED — Score=23 (XSS=20). Script tag vector + libinjection detection. Retried 3×, all blocked.</td>
+   <td>XSS — BLOCKED — Score=23 (XSS=20). Script tag vector + libinjection detection. Retried 3×, all blocked.</td>
   </tr>
   <tr>
    <td>18:01:43</td>
@@ -97,3 +97,14 @@ the commands are essentially a `ctrl` + `F` but for logs. it is using a regular 
   </tr>
  </tbody>
 </table>
+
+**Deliverable 11**:
+
+What is the difference between a WAF and a traditional firewall? What layer of the network model does each operate at?
+* A Web Application Firewall is better for protecting web applications by filtering HTTP/S traffic against threats like SQL injection and cross-site scripting. 
+* A traditional firewall operates at lower network layers filtering traffic based on IP addresses and ports to protect the overall network perimeter
+ModSecurity uses signature-based detection. What are the limitations to this approach? What kind of attacks might slip through?
+* modsec is effective against known threats but since it is reactive it can be vulnerable to zero-day attacks and obfuscation techniques.
+* It also needs constant updates, generates false positives, and cannot detect encrypted traffic.
+How does what you saw in the modsec_audit.log compare to what you’ve seen in previous labs?
+* this connects to previous labs since it is just a different kind of log we are auditing. other logs have been for the system while these logs are for different http requests and attempts at attacks on a web server/page

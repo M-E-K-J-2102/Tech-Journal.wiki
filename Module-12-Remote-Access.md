@@ -34,3 +34,15 @@ I am currently in the `/home/champuser` directory
 **Deliverable 10**:
 
 <img width="997" height="721" alt="image" src="https://github.com/user-attachments/assets/51bc488f-a110-45cd-a813-49660e154f3d" />
+
+**Deliverable 11**:
+
+<img width="635" height="437" alt="image" src="https://github.com/user-attachments/assets/f9b301db-23e8-4fdf-acf4-ecae35e332b2" />
+
+
+**Deliverable 12**:
+
+<img width="620" height="425" alt="image" src="https://github.com/user-attachments/assets/bd432fd6-e6cc-495f-a8d7-d8a8dd9364a9" />
+
+**Deliverable 13**:
+the fact that both logs were found means that there was not just a login into my computer but also a successful one with an established connection from a remote location. if only the first log was found it would mean someone logged into my computer but they were physically there while logging in. the second log shows us that they logged in from a remote location which adds to the challenge of having to find the person by tracing back where the connection came from. 
